@@ -10,7 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/threat")
-@CrossOrigin(origins = "http://localhost:3000") // ✅ allow React frontend
+@CrossOrigin(origins = "*") // ✅ allow React frontend
 public class ThreatController {
 
     private final ThreatService service;
